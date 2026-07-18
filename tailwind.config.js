@@ -36,6 +36,8 @@ export default {
             },
             fontFamily: {
                 sans: ['"Nunito Sans"', ...defaultTheme.fontFamily.sans],
+                // Young Serif carries the headlines; body copy stays on Nunito Sans.
+                display: ['"Young Serif"', ...defaultTheme.fontFamily.serif],
             },
         },
     },

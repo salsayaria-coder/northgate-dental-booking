@@ -10,7 +10,7 @@
 <section id="dentists" class="bg-white py-20">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <div class="max-w-2xl">
-            <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Meet your dentists</h2>
+            <h2 class="font-display text-3xl tracking-tight text-slate-900 sm:text-4xl">Meet your dentists</h2>
             <p class="mt-3 text-lg text-slate-600">Experienced, friendly, and honest about what you do — and don't — need.</p>
         </div>
 
@@ -19,7 +19,7 @@
                 <article class="rounded-2xl border border-slate-100 bg-slate-50 p-6 text-center shadow-sm">
                     {{-- Photo placeholder --}}
                     <span
-                        class="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-primary-100 text-2xl font-extrabold text-primary-700"
+                        class="mx-auto flex h-24 w-24 items-center justify-center rounded-full bg-gradient-to-br from-primary-100 to-primary-300 font-display text-2xl text-primary-800"
                         aria-hidden="true">{{ $initials }}</span>
                     <h3 class="mt-4 text-lg font-bold text-slate-900">{{ $name }}</h3>
                     <p class="text-sm font-semibold text-primary-600">{{ $specialty }}</p>

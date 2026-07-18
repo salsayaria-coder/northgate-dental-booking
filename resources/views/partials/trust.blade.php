@@ -1,7 +1,11 @@
 {{-- Why choose us + testimonials --}}
-<section id="about" class="bg-primary-900 py-20 text-white">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 class="text-3xl font-extrabold tracking-tight">Why patients choose Northgate</h2>
+<section id="about" class="relative overflow-hidden bg-primary-950 py-20 text-white">
+    {{-- Ambient glow (decorative) --}}
+    <div aria-hidden="true"
+        class="pointer-events-none absolute -top-32 right-0 h-80 w-[36rem] rounded-full bg-primary-600/25 blur-3xl"></div>
+
+    <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <h2 class="font-display text-3xl tracking-tight sm:text-4xl">Why patients choose Northgate</h2>
 
         <div class="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             @php
@@ -14,7 +18,7 @@
             @endphp
             @foreach ($points as [$icon, $title, $blurb])
                 <div>
-                    <span class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-primary-800 text-primary-200">
+                    <span class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-primary-200">
                         <x-icon :name="$icon" class="h-5 w-5" />
                     </span>
                     <h3 class="mt-3 font-bold">{{ $title }}</h3>
@@ -33,7 +37,7 @@
                 ];
             @endphp
             @foreach ($quotes as [$quote, $name])
-                <figure class="rounded-2xl bg-primary-800/60 p-6">
+                <figure class="rounded-2xl border border-white/10 bg-white/5 p-6 backdrop-blur">
                     <div class="flex gap-1 text-accent-400" role="img" aria-label="5 out of 5 stars">
                         @for ($i = 0; $i < 5; $i++)
                             <x-icon name="star" class="h-4 w-4 fill-current" />

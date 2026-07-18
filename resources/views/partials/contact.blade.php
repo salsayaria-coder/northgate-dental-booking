@@ -2,7 +2,7 @@
 <section id="contact" class="bg-white py-20">
     <div class="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-2">
         <div>
-            <h2 class="text-3xl font-extrabold tracking-tight text-slate-900">Come say hello</h2>
+            <h2 class="font-display text-3xl tracking-tight text-slate-900 sm:text-4xl">Come say hello</h2>
             <p class="mt-3 text-lg text-slate-600">Street parking out front, and we're two minutes from Riverside station.</p>
 
             <ul class="mt-8 space-y-5">
